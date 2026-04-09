@@ -1,41 +1,31 @@
-# Prerequisites
-*.d
+# STM32CubeIDE
+.cproject
+.project
+.settings/
+Debug/
+Release/
+build/
+*.elf
+*.hex
+*.bin
+*.map
 
-# Compiled Object files
-*.slo
-*.lo
-*.o
-*.obj
+# STM32CubeMX
+STM32CubeMX.log
+*.ioc.bak
 
-# Precompiled Headers
-*.gch
-*.pch
+# IDE
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
 
-# Linker files
-*.ilk
+# Python (for utilities)
+__pycache__/
+*.pyc
+.venv/
 
-# Debugger Files
-*.pdb
-
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
-*.out
-*.app
-
-# debug information files
-*.dwo
+# OS
+Thumbs.db
+.DS_Store
